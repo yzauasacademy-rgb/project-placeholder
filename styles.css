@@ -25,8 +25,8 @@ button{font-family:inherit;cursor:pointer}
 .nav-links.open a{padding:12px 0;border-bottom:1px solid var(--line)}
 .logo{display:flex;flex-direction:column;align-items:center;line-height:1;justify-self:center}
 .logo-arc{width:150px;height:46px;overflow:visible}
-.logo-arc text{font-family:var(--display);font-style:italic;font-size:44px;letter-spacing:1px;fill:var(--white)}
-.logo-sub{font-family:var(--display);font-size:11px;letter-spacing:6px;margin-top:-8px}
+.logo-arc text{font-family:var(--display);font-style:normal;font-weight:900;font-size:52px;letter-spacing:0;fill:var(--white)}
+.logo-sub{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:8px;margin-top:-6px;color:#fff}
 .nav-icons{display:flex;gap:6px;justify-self:end;align-items:center}
 .cart-badge{position:absolute;top:-2px;right:-4px;background:var(--white);color:#000;font-size:10px;
   font-weight:700;border-radius:50%;width:16px;height:16px;display:grid;place-items:center}
