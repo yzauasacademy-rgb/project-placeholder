@@ -1,6 +1,6 @@
 /* ============================================================
    PICADILHA CLOTHING — catálogo
-   Links de afiliado reais do Mercado Livre (50 produtos, gerados 21/12/2026).
+   Links de afiliado reais do Mercado Livre (66 produtos, gerados 21/12/2026).
    Preços da grade de busca nessa data; conferir periodicamente.
    fit: "despojadas" | "slims" | null
    ============================================================ */
@@ -55,6 +55,22 @@ const PRODUCTS = [
   { id: 18, name: "Calça Jeans Jogador Skinny Destroyed Marmorizada", price: 149.90, category: "Calças", fit: "slims", badge: null, image: "https://http2.mlstatic.com/D_NQ_NP_984038-MLB107912917733_032026-O.webp", affiliateUrl: "https://meli.la/2UW3wvP" },
   { id: 23, name: "Camiseta Americana Ribana Canelada Slim Premium", price: 34.70, category: "Camisetas", fit: "slims", badge: null, image: "https://http2.mlstatic.com/D_NQ_NP_706123-MLB109974842771_032026-O.webp", affiliateUrl: "https://meli.la/1wv42EV" },
   { id: 47, name: "Boné Aba Reta Snapback Streetwear Use Young", price: 69.96, category: "Bonés", fit: null, badge: null, image: "https://http2.mlstatic.com/D_NQ_NP_641954-MLA112073098558_062026-O.webp", affiliateUrl: "https://meli.la/33MDHmA" },
+  { id: 51, name: "Óculos de Sol Quadrado Premium UV400", price: 34.86, category: "Acessórios", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_762556-MLB118018948151_092026-O-oculos-de-sol-quadrado-masculino-premium-proteco-uv400.webp", affiliateUrl: "https://meli.la/2vn8Mxt" },
+  { id: 52, name: "Kit 2 Bonés Básico Aba Curva", price: 41.90, category: "Bonés", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_915082-MLB95974061330_102025-O.webp", affiliateUrl: "https://meli.la/1JRFjv4" },
+  { id: 53, name: "Kit Corrente + Pulseira + Pingente Cruz Ouro 18k", price: 27.65, category: "Acessórios", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_889078-MLA106134008204_022026-O.webp", affiliateUrl: "https://meli.la/2F6TyPy" },
+  { id: 54, name: "Kit Cordão 70cm + Pulseira + Pingente Ouro 18k", price: 59.90, category: "Acessórios", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_928416-MLB53160565674_012023-O.webp", affiliateUrl: "https://meli.la/2cBKCGy" },
+  { id: 55, name: "Kit 2 Pulseiras Prata Grumet Baiano", price: 29.45, category: "Acessórios", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_888654-MLB112283395341_052026-O.webp", affiliateUrl: "https://meli.la/2He9S3r" },
+  { id: 56, name: "Kit Relógio + Corrente + Pulseira", price: 85.00, category: "Acessórios", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_628449-MLB111595628165_052026-O.webp", affiliateUrl: "https://meli.la/2TsiEpo" },
+  { id: 57, name: "Cinto Punk Ilhós Duplo com Corrente", price: 25.36, category: "Acessórios", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_692036-MLB123472571471_122026-O.webp", affiliateUrl: "https://meli.la/2frXygB" },
+  { id: 58, name: "Kit Ice Cravejado Corrente + Pulseira Espinhada", price: 56.32, category: "Acessórios", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_926241-MLB75974796498_042024-O.webp", affiliateUrl: "https://meli.la/1X5oq1G" },
+  { id: 59, name: "Jaqueta Puffer Impermeável Inverno", price: 64.90, category: "Jaquetas", fit: "despojadas", badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_829600-MLB112200803145_052026-O.webp", affiliateUrl: "https://meli.la/2CjjXeh" },
+  { id: 60, name: "Jaqueta Puffer Corta-Vento Bobojaco", price: 78.96, category: "Jaquetas", fit: "despojadas", badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_811090-MLB100876469203_122025-O.webp", affiliateUrl: "https://meli.la/2BRtXyr" },
+  { id: 61, name: "Jaqueta Corta-Vento Impermeável com Capuz", price: 54.96, category: "Jaquetas", fit: "despojadas", badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_732669-MLB118591015197_102026-O.webp", affiliateUrl: "https://meli.la/1Keh9yX" },
+  { id: 62, name: "Jaqueta Corta-Vento Impermeável Treino", price: 52.29, category: "Jaquetas", fit: "despojadas", badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_788227-MLB96848719222_112025-O.webp", affiliateUrl: "https://meli.la/2q2hhM9" },
+  { id: 63, name: "Tênis Mizuno Jet 8", price: 246.25, category: "Tênis", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_923785-MLB107391725800_032026-O.webp", affiliateUrl: "https://meli.la/2TsxKMe" },
+  { id: 64, name: "Tênis Mizuno Space 6", price: 231.71, category: "Tênis", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_980024-MLA100687251734_122025-O.webp", affiliateUrl: "https://meli.la/25BjeUB" },
+  { id: 65, name: "Tênis Mizuno Stratos 3", price: 339.99, category: "Tênis", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_739748-MLB113161673980_072026-O.webp", affiliateUrl: "https://meli.la/2dbgcV1" },
+  { id: 66, name: "Tênis Mizuno Wave Dynasty 5", price: 329.90, category: "Tênis", fit: null, badge: "🔥 Mais Vendido", image: "https://http2.mlstatic.com/D_NQ_NP_2X_704057-MLB116946415994_092026-O.webp", affiliateUrl: "https://meli.la/25oPtx5" },
 ];
 
 const CATEGORIES = [
@@ -63,6 +79,7 @@ const CATEGORIES = [
   { name: "Tênis",      image: "https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=700&q=80" },
   { name: "Bonés",      image: "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=700&q=80" },
   { name: "Acessórios", image: "https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=700&q=80" },
+  { name: "Jaquetas",   image: "https://http2.mlstatic.com/D_NQ_NP_2X_811090-MLB100876469203_122025-O.webp" },
   { name: "Conjuntos",  image: "https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?auto=format&fit=crop&w=700&q=80" },
 ];
 
