@@ -1,8 +1,9 @@
 {
   "name": "picadilha-clothing",
-  "version": "1.0.0",
   "private": true,
+  "version": "1.0.0",
   "scripts": {
-    "dev": "python3 dev_server.py"
+    "dev": "python3 dev_server.py",
+    "build": "mkdir -p dist && cp index.html styles.css app.js dist/"
   }
 }
