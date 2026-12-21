@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PICADILHA CLOTHING — Streetwear Americano</title>
+<meta name="description" content="Picadilha Clothing — moda masculina picadilha x American streetwear. Calças despojadas e slims, camisetas, tênis e acessórios.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav">
+  <button class="icon-btn hamburger" id="hamburger" aria-label="Abrir menu">☰</button>
+  <nav class="nav-links" id="navLinks">
+    <a href="#inicio" class="active">Início</a>
+    <a href="#colecoes">Coleções</a>
+    <a href="#colecoes" data-cat-link="Calças">Roupas</a>
+    <a href="#colecoes" data-cat-link="Acessórios">Acessórios</a>
+    <a href="#destaques">Ofertas</a>
+  </nav>
+
+  <a class="logo" href="#inicio" aria-label="Picadilha Clothing">
+    <svg class="logo-arc" viewBox="0 0 300 92" aria-hidden="true">
+      <defs><path id="arcPath" d="M 8 84 Q 150 -34 292 84"/></defs>
+      <text><textPath href="#arcPath" startOffset="50%" text-anchor="middle">PICADILHA</textPath></text>
+    </svg>
+    <span class="logo-sub">C L O T H I N G</span>
+  </a>
+
+  <div class="nav-icons">
+    <button class="icon-btn" id="searchToggle" aria-label="Buscar">⌕</button>
+    <button class="icon-btn" aria-label="Conta">◯</button>
+    <button class="icon-btn cart" aria-label="Sacola">🛒<span class="cart-badge" id="favCount">0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <img class="hero-model" alt="Modelo streetwear de boné, óculos escuros e corrente cubana"
+      src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=1000&q=80"
+      onerror="this.onerror=null;this.src='https://picsum.photos/seed/picadilha-model/900/1200?grayscale'">
+    <div class="hero-copy">
+      <h1>STREETWEAR<br>AMERICANO</h1>
+      <p>Estilo, atitude e autenticidade.</p>
+      <a class="btn-white" href="#destaques">Comprar Agora <span>→</span></a>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <section class="trust">
+    <div><span class="trust-icon">🚚</span><p><strong>Entrega garantida</strong><br>pela plataforma</p></div>
+    <div><span class="trust-icon">🛡️</span><p><strong>Compra segura</strong><br>e protegida</p></div>
+    <div><span class="trust-icon">💳</span><p><strong>Parcele no cartão</strong><br>em até 12x</p></div>
+    <div><span class="trust-icon">📦</span><p><strong>Sem estoque</strong><br>Direto do parceiro</p></div>
+  </section>
+
+  <!-- ===== CATEGORIAS ===== -->
+  <section class="section" id="categorias">
+    <h2>Categorias</h2>
+    <div class="cat-row" id="catRow"></div>
+  </section>
+
+  <!-- ===== DESTAQUES ===== -->
+  <section class="section" id="destaques">
+    <div class="section-head">
+      <h2>Destaques da Picadilha</h2>
+      <a href="#colecoes">Ver todos →</a>
+    </div>
+    <div class="product-row" id="featuredRow"></div>
+  </section>
+
+  <!-- ===== COLEÇÕES ===== -->
+  <section class="section" id="colecoes">
+    <div class="section-head"><h2>Coleções</h2></div>
+
+    <div class="filters">
+      <div class="chips" id="fitChips">
+        <button class="chip active" data-fit="todas">Todas</button>
+        <button class="chip" data-fit="despojadas">Despojadas</button>
+        <button class="chip" data-fit="slims">Slims</button>
+      </div>
+      <div class="chips" id="catChips"></div>
+      <input class="search" id="searchInput" type="search" placeholder="Buscar produto..." aria-label="Buscar produto">
+    </div>
+
+    <div class="product-grid" id="catalogGrid"></div>
+    <p class="empty" id="emptyMsg" hidden>Nenhum produto encontrado nessa busca.</p>
+  </section>
+
+  <!-- ===== FOOTER BANNER ===== -->
+  <footer class="footer">
+    <div class="footer-banner">
+      <a class="logo logo-footer" href="#inicio" aria-label="Picadilha Clothing">
+        <svg class="logo-arc" viewBox="0 0 300 92" aria-hidden="true">
+          <defs><path id="arcPathFooter" d="M 8 84 Q 150 -34 292 84"/></defs>
+          <text><textPath href="#arcPathFooter" startOffset="50%" text-anchor="middle">PICADILHA</textPath></text>
+        </svg>
+        <span class="logo-sub">C L O T H I N G</span>
+      </a>
+      <div class="footer-divider" aria-hidden="true"></div>
+      <p class="footer-slogan">MODA MASCULINA<br>COM ATITUDE.</p>
+    </div>
+    <p class="disclosure">A Picadilha Clothing utiliza links de afiliados. A compra, o pagamento, a entrega e as trocas são realizados pela plataforma parceira (Mercado Livre) e pelo vendedor do produto.</p>
+    <p class="copyright">© <span id="year"></span> Picadilha Clothing — nossa marca, nossa audiência, produtos de parceiros.</p>
+  </footer>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>
